@@ -2,7 +2,8 @@
 Новый абзац
 
 ```cpp
-std::cout << "Hello, world"
+std::cout << "Hello, world";
+int n = 10;
 ```
 
 - std::cout
